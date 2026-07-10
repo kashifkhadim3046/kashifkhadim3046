@@ -8,8 +8,8 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=kahifkhadim3046&color=7dd3fc&style=flat-square&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/kahifkhadim3046?color=7dd3fc&style=flat-square&label=FOLLOWERS)
+![Profile Views](https://komarev.com/ghpvc/?username=kashifkhadim3046&color=7dd3fc&style=flat-square&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/kashifkhadim3046?color=7dd3fc&style=flat-square&label=FOLLOWERS)
 
 </div>
 
@@ -39,7 +39,7 @@ const kashif = {
 ### 🖼️ CodeAlpha_ImageGallery
 > A wallpaper gallery app for browsing different types of wallpapers.
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=kahifkhadim3046&repo=CodeAlpha_ImageGallery&theme=nord&border_color=7dd3fc&title_color=7dd3fc" alt="CodeAlpha_ImageGallery"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=kashifkhadim3046&repo=CodeAlpha_ImageGallery&theme=nord&border_color=7dd3fc&title_color=7dd3fc" alt="CodeAlpha_ImageGallery"/>
 
 | Layer      | Technology       |
 |------------|------------------|
@@ -47,14 +47,14 @@ const kashif = {
 | Styling    | CSS              |
 | Logic      | JavaScript       |
 
-🔗 [Code](https://github.com/kahifkhadim3046/CodeAlpha_ImageGallery)
+🔗 [Code](https://github.com/kashifkhadim3046/CodeAlpha_ImageGallery)
 
 <br/>
 
 ### 🧮 CodeAlpha_Calculator
 > A calculator for basic arithmetic operations.
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=kahifkhadim3046&repo=CodeAlpha_Calculator&theme=nord&border_color=7dd3fc&title_color=7dd3fc" alt="CodeAlpha_Calculator"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=kashifkhadim3046&repo=CodeAlpha_Calculator&theme=nord&border_color=7dd3fc&title_color=7dd3fc" alt="CodeAlpha_Calculator"/>
 
 | Layer      | Technology       |
 |------------|------------------|
@@ -62,14 +62,14 @@ const kashif = {
 | Styling    | CSS              |
 | Logic      | JavaScript       |
 
-🔗 [Code](https://github.com/kahifkhadim3046/CodeAlpha_Calculator)
+🔗 [Code](https://github.com/kashifkhadim3046/CodeAlpha_Calculator)
 
 <br/>
 
 ### 🎵 CodeAlpha_MusicPlayer
 > A music player for listening to audio songs.
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=kahifkhadim3046&repo=CodeAlpha_MusicPlayer&theme=nord&border_color=7dd3fc&title_color=7dd3fc" alt="CodeAlpha_MusicPlayer"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=kashifkhadim3046&repo=CodeAlpha_MusicPlayer&theme=nord&border_color=7dd3fc&title_color=7dd3fc" alt="CodeAlpha_MusicPlayer"/>
 
 | Layer      | Technology       |
 |------------|------------------|
@@ -77,7 +77,7 @@ const kashif = {
 | Styling    | CSS              |
 | Logic      | JavaScript       |
 
-🔗 [Code](https://github.com/kahifkhadim3046/CodeAlpha_MusicPlayer)
+🔗 [Code](https://github.com/kashifkhadim3046/CodeAlpha_MusicPlayer)
 
 <br/>
 
@@ -97,12 +97,12 @@ const kashif = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=kahifkhadim3046&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=ffffff" alt="GitHub Stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kahifkhadim3046&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=ffffff" alt="Top Languages" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=kashifkhadim3046&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=ffffff" alt="GitHub Stats" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kashifkhadim3046&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=ffffff" alt="Top Languages" height="165"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=kahifkhadim3046&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com?user=kashifkhadim3046&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc" alt="GitHub Streak"/>
 
 </div>
 
@@ -111,7 +111,7 @@ const kashif = {
 ## 🏆 Trophies
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=kahifkhadim3046&theme=nord&no-frame=true&no-bg=true&margin-w=10" alt="GitHub Trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=kashifkhadim3046&theme=nord&no-frame=true&no-bg=true&margin-w=10" alt="GitHub Trophies"/>
 </div>
 
 <br/>
@@ -119,7 +119,7 @@ const kashif = {
 ## 📈 Contribution Activity
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kahifkhadim3046&theme=nord&color=7dd3fc&line=7dd3fc&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kashifkhadim3046&theme=nord&color=7dd3fc&line=7dd3fc&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" width="100%"/>
 </div>
 
 <br/>
